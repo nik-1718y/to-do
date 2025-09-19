@@ -1,0 +1,115 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background:rgb(85, 85, 2);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center; 
+}
+
+
+.container {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+
+.Add-todo {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.submit-btn {
+  padding: 10px 15px;
+  font-size: 16px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+.all-tasks h3 {
+  margin-bottom: 10px;
+}
+
+
+.all-tasks li {
+  list-style: none;
+  background: #f1f1f1;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.all-tasks li button {
+  padding: 5px 8px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.all-tasks li button:nth-child(2) {
+  background: #dc3545;
+  color: white;
+}
+
+.all-tasks li button:nth-child(3) {
+  background: #28a745;
+  color: white;
+}
+
+.all-tasks li button:nth-child(4) {
+  background: #ffc107;
+  color: black;
+}
+
+
+.extra {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .Add-todo {
+    flex-direction: column;
+  }
+  .submit-btn {
+    width: 100%;
+  }
+}
